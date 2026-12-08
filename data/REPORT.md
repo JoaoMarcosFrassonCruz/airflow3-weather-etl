@@ -1,19 +1,19 @@
 # Clima nas capitais
 
-Último dia processado: 2026-12-06. Histórico com 28 dias e 224 registros, desde 2026-11-07.
+Último dia processado: 2026-12-07. Histórico com 29 dias e 232 registros, desde 2026-11-07.
 
 Arquivo gerado pelo workflow `daily-weather.yml`.
 
 | # | Capital | UF | Média °C | Mín °C | Máx °C | Umidade % | Chuva mm |
 |---|---------|----|---------:|-------:|-------:|----------:|---------:|
-| 1 | Salvador | BA | 27.9 | 25.3 | 30.5 | 61.8 | 0.0 |
-| 2 | Recife | PE | 27.3 | 23.9 | 29.8 | 73.5 | 5.0 |
-| 3 | Manaus | AM | 25.8 | 24.7 | 26.7 | 92.8 | 51.4 |
-| 4 | Porto Alegre | RS | 24.7 | 19.5 | 32.0 | 73.1 | 8.7 |
-| 5 | Brasília | DF | 22.6 | 19.2 | 28.1 | 74.8 | 2.2 |
-| 6 | Rio de Janeiro | RJ | 21.5 | 20.1 | 22.9 | 91.9 | 6.1 |
-| 7 | Belo Horizonte | MG | 20.8 | 17.6 | 25.5 | 82.4 | 7.4 |
-| 8 | São Paulo | SP | 18.4 | 15.8 | 22.7 | 92.8 | 26.9 |
+| 1 | Salvador | BA | 27.9 | 24.2 | 30.4 | 67.1 | 1.6 |
+| 2 | Recife | PE | 27.1 | 23.9 | 29.7 | 79.5 | 8.3 |
+| 3 | Manaus | AM | 26.2 | 24.7 | 27.9 | 88.1 | 16.2 |
+| 4 | Porto Alegre | RS | 24.1 | 19.8 | 29.7 | 78.5 | 15.0 |
+| 5 | Rio de Janeiro | RJ | 24.0 | 21.2 | 28.4 | 89.7 | 5.5 |
+| 6 | Brasília | DF | 21.9 | 19.2 | 27.4 | 81.1 | 13.5 |
+| 7 | São Paulo | SP | 21.6 | 18.6 | 25.6 | 81.7 | 12.5 |
+| 8 | Belo Horizonte | MG | 21.2 | 18.3 | 26.0 | 84.3 | 7.9 |
 
 ## Recordes do histórico
 - Maior temperatura: 36.3 °C em Manaus (2026-11-25)
